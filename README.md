@@ -4,6 +4,8 @@
 **Instructor:** Dr. Hossein Asadi  
 **Course Duration:** October 2025 – February 2026  
 
+Also HW are available: https://drive.google.com/drive/folders/1dxGjF3XoWf2CItW20FGjd2D-NxYhm4LE
+
 ### 📌 Project Overview
 
 In this project, we completed the development of a custom file system and integrated it into the Linux operating system using a **Linux Kernel Module (LKM)**. The implementation builds on earlier practical exercises where the file system logic was developed step by step in user space.
