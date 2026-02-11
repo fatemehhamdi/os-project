@@ -1,4 +1,4 @@
-# os-
+# os-project
 ## 🖥️ Operating Systems Course Project – File System Implementation
 
 **Instructor:** Dr. Hossein Asadi  
